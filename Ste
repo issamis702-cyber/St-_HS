@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="fr">
+<head
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STE HS - Aménagement & Menuiserie Métallique</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#1a1a1a; color:#f4f4f4; }
+        header { background:#111; color:#ff9900; padding:30px 0; text-align:center; }
+        header h1 { margin:0; font-size:2.5em; }
+        header p { margin:5px 0 0 0; font-size:1.2em; }
+        nav { text-align:center; margin:20px 0; }
+        nav a { margin:0 15px; text-decoration:none; color:#ff9900; font-weight:bold; transition:0.3s; }
+        nav a:hover { color:#fff; }
+        .section { padding:60px 20px; max-width:1100px; margin:0 auto; }
+        .services { display:flex; flex-wrap:wrap; gap:25px; justify-content:center; }
+        .service { background:#222; padding:25px; flex:1 1 220px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.3); transition:0.3s; }
+        .service:hover { transform:translateY(-5px); box-shadow:0 6px 15px rgba(0,0,0,0.4); }
+        .service h3 { color:#ff9900; }
+        footer { background:#111; color:#f4f4f4; text-align:center; padding:25px 0; margin-top:20px; }
+        footer a { color:#ff9900; text-decoration:none; margin:0 5px; }
+        .contact-button { display:inline-block; padding:10px 20px; background:#ff9900; color:#111; border-radius:5px; text-decoration:none; margin:5px; font-weight:bold; }
+        .hero { background:url('https://via.placeholder.com/1200x400') no-repeat center/cover; height:400px; display:flex; align-items:center; justify-content:center; color:#fff; text-shadow:2px 2px 5px #000; font-size:2em; font-weight:bold; }
+    </style>
+</head>
+<body><header>
+    <h1>STE HS</h1>
+    <p>Votre partenaire de confiance pour Aluminium, Inox et Bois</p>
+</header><nav>
+    <a href="#services">Services</a>
+    <a href="#why">Pourquoi Nous</a>
+    <a href="#contact">Contact</a>
+</nav><div class="hero">
+    Aménagement & Façades Modernes
+</div><section class="section" id="services">
+    <h2 style="text-align:center; color:#ff9900;">Nos Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Menuiserie Métallique</h3>
+            <p>Portes, fenêtres, structures métalliques sur mesure.</p>
+        </div>
+        <div class="service">
+            <h3>Aluminium</h3>
+            <p>Façades, vérandas, portes et fenêtres modernes.</p>
+        </div>
+        <div class="service">
+            <h3>Inox</h3>
+            <p>Rampes, garde-corps et cuisines professionnelles.</p>
+        </div>
+        <div class="service">
+            <h3>Habillage Bois</h3>
+            <p>Intérieur et extérieur avec design sur mesure.</p>
+        </div>
+        <div class="service">
+            <h3>Façades Alucobond</h3>
+            <p>Modernes, durables et personnalisées selon vos besoins.</p>
+        </div>
+    </div>
+</section><section class="section" id="why">
+    <h2 style="text-align:center; color:#ff9900;">Pourquoi Nous Choisir</h2>
+    <ul style="max-width:700px;margin:0 auto; line-height:1.8;">
+        <li>Qualité et finition soignée</li>
+        <li>Respect des délais</li>
+        <li>Solutions personnalisées pour particuliers et professionnels</li>
+        <li>Design moderne & industriel</li>
+    </ul>
+</section><section class="section" id="contact" style="text-align:center;">
+    <h2 style="color:#ff9900;">Contactez-nous</h2>
+    <p>📞 06 07 91 34 21 / 06 66 61 77 11</p>
+    <p>📧 issamis702@gmail.com</p>
+    <p>📍 Oujda</p>
+    <a href="tel:+212607913421" class="contact-button">Appeler</a>
+    <a href="https://wa.me/212607913421" class="contact-button">WhatsApp</a>
+</section><footer>
+    <p>© 2026 STE HS – Tous droits réservés | 
+    <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">LinkedIn</a></p>
+</footer></body>
